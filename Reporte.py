@@ -54,7 +54,7 @@ def generar_reporte(texto):
 
     for palabra, frecuencia in palabras_top:
 
-        print(palabra," -> ",frecuencia)
+        print(palabra," -- ",frecuencia)
 
     print("\nAnálisis de sentimiento")
 
@@ -62,7 +62,6 @@ def generar_reporte(texto):
 
     print("Puntuación:", puntuacion)
 
-    print("\n" + "=" * 50)
 
 
 print("reporte cargado correctamente")
