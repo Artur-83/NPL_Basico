@@ -22,4 +22,3 @@ def stopWords (token: list) -> list:
             texto_limpio.append(palabra)
     return texto_limpio
 
-print("Procesamiento cargado correctamente")

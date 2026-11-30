@@ -101,5 +101,4 @@ def sentimiento(token: list) -> tuple:
         sentimiento = "Neutral"
     return sentimiento, puntuacion
 
-print("analisis cargado correctamente")
 

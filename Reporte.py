@@ -61,7 +61,3 @@ def generar_reporte(texto):
     print("Clasificación:",clasificacion)
 
     print("Puntuación:", puntuacion)
-
-
-
-print("reporte cargado correctamente")
