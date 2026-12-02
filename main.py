@@ -2,17 +2,14 @@ from auxiliar import seleccionar_archivo
 from auxiliar import cargar_texto
 from Reporte import generar_reporte
 
-def principal():
+ruta = seleccionar_archivo()
 
-    ruta = seleccionar_archivo(titulo="Seleccione un archivo",tipos_archivo=[("Archivos de texto", "*.txt")])
+if ruta:
 
-    if ruta:
-        texto = cargar_texto(ruta)
-        generar_reporte(texto)
+    texto = cargar_texto(ruta)
 
-    else:
+    generar_reporte(texto)
 
-        print("No seleccionaste ningún archivo.")
+else:
 
-if __name__ == "__main__":
-    principal()
+    print("No seleccionaste ningún archivo.")
